@@ -1,4 +1,6 @@
 #! /bin/bash
+set -e
+
 export ARCH=arm64
 export CROSS_COMPILE=aarch64-linux-gnu-
 
@@ -40,4 +42,4 @@ find . | cpio -o --format=newc > ../rootfs.img
 cd ../
 gzip -c rootfs.img > rootfs.img.gz
 
-cp rootfs.img ../../prebuilt/qemu-aarch64-virt/archive
+# cp rootfs.img ../../prebuilt/arch/aarch64/qemu-aarch64-virt/archive
